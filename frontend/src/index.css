@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #161616;
+  --color-surface: #1E2326;
+  --color-slate-deep: #3D4D55;
+  --color-bronze: #B58863;
+  --color-beige: #D3C3B9;
+  --color-muted: #A79E9C;
+  --color-ivory: #F5F0EC;
+
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #161616;
+    color: #F5F0EC;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+}
+
+.institutional-surface {
+  background: linear-gradient(160deg, rgba(30, 35, 38, 0.96) 0%, rgba(22, 22, 22, 0.98) 100%);
+  border: 1px solid rgba(211, 195, 185, 0.14);
+  box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.55);
+}
+
+.institutional-subtle-card {
+  background-color: #1E2326;
+  border: 1px solid rgba(211, 195, 185, 0.12);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #161616;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3D4D55;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B58863;
+}
